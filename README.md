@@ -4,11 +4,10 @@
 </picture>
 
 <p>
-  <a href="https://aixy-gateway.com"><img src="assets/aixy.svg" width="49%" alt="Aixy, the European AI gateway for enterprise teams"></a>
-  <a href="https://buenos-dias-podcast.es"><img src="assets/buenos-dias.svg" width="49%" alt="Buenos días, a daily news podcast in Spanish made by an AI agent"></a>
+  <a href="https://aixy-gateway.com"><img src="assets/aixy.svg" width="49.5%" alt="Aixy, the enterprise AI gateway"></a><a href="https://buenos-dias-podcast.es"><img src="assets/buenos-dias.svg" width="49.5%" alt="Buenos días, a daily news podcast in Spanish made by an AI agent"></a>
 </p>
 
-**I'm building [Aixy](https://aixy-gateway.com)**, the European AI gateway for enterprise teams. It routes every model call to cut AI spend, enforces security guardrails by default, and keeps every budget and tool under control.
+**I'm building [Aixy](https://aixy-gateway.com)**, the enterprise AI gateway. It routes every model call to cut AI spend, enforces security guardrails by default, and keeps every budget and tool under control.
 
 **I also run [Buenos días](https://buenos-dias-podcast.es)**, a daily news podcast in Spanish. An AI agent reads the sources, picks the stories, writes the script, voices it and publishes the episode, Monday to Friday, with no human in the loop. Every model call and tool runs through Aixy, and [the code is open](https://github.com/aixy-tech/ai-daily-podcast).
 
