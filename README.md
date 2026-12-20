@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Óscar Caballero. Restless mind, technical founder of Aixy.">
+  <img src="assets/header-light.svg" width="100%" alt="Óscar Caballero. Restless mind.">
 </picture>
 
 <p>
