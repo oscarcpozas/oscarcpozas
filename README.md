@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Óscar Caballero. Restless mind.">
-</picture>
-
 <p>
   <a href="https://aixy-gateway.com"><img src="assets/aixy.svg" width="49.5%" alt="Aixy, the enterprise AI gateway"></a><a href="https://buenos-dias-podcast.es"><img src="assets/buenos-dias.svg" width="49.5%" alt="Buenos días, a daily news podcast in Spanish made by an AI agent"></a>
 </p>
