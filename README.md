@@ -15,5 +15,3 @@ Before that:
 
 - [gb_emu_rs](https://github.com/oscarcpozas/gb_emu_rs), a Game Boy emulator in Rust, written to learn how the machine works.
 - [Navigation in a multi-module Android project](https://medium.com/ninetyniners/navigation-in-multi-module-android-project-33d14b91f08), from my time at NinetyNine.
-
-[X](https://x.com/oscarcpozas)
