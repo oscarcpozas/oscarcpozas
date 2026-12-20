@@ -5,7 +5,7 @@
 
 <p>
   <a href="https://aixy-gateway.com"><img src="assets/aixy.svg" width="49%" alt="Aixy, the European AI gateway for enterprise teams"></a>
-  <a href="https://buenos-dias-podcast.es"><img src="assets/buenos-dias.svg" width="49%" align="right" alt="Buenos días, a daily news podcast in Spanish made by an AI agent"></a>
+  <a href="https://buenos-dias-podcast.es"><img src="assets/buenos-dias.svg" width="49%" alt="Buenos días, a daily news podcast in Spanish made by an AI agent"></a>
 </p>
 
 **I'm building [Aixy](https://aixy-gateway.com)**, the European AI gateway for enterprise teams. It routes every model call to cut AI spend, enforces security guardrails by default, and keeps every budget and tool under control.
